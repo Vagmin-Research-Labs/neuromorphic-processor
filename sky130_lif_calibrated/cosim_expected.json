@@ -1,0 +1,26 @@
+{
+ "image": 47,
+ "neuron": 50,
+ "dt_s": 1e-05,
+ "t_stop_s": 0.00025,
+ "reset_mode": "subtract",
+ "spike_steps": [
+  2,
+  7,
+  12,
+  15,
+  19,
+  23
+ ],
+ "spike_time_end_of_step_s": [
+  3.0000000000000004e-05,
+  8e-05,
+  0.00013000000000000002,
+  0.00016,
+  0.0002,
+  0.00024000000000000003
+ ],
+ "max_current_nA": 12.078499515896997,
+ "mean_current_nA": 4.992446466570758,
+ "note": "SPICE spikes should land within about +-1 step; first spike may come earlier because Vmem starts at 0 V while later spikes start from the reset undershoot."
+}
